@@ -1,0 +1,9 @@
+# Keep the golfed sources byte-exact on every OS: the newlines inside their
+# string literals are part of the screen output and of the byte count.
+*.rs -text
+*.cjs -text
+*.wasm binary
+
+# Test scripts and data stay LF on every OS.
+*.sh text eol=lf
+*.txt text eol=lf
