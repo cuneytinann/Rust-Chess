@@ -1,0 +1,344 @@
+# Edge positions for test/run.sh: probe (l1, l2) and oracle probe must print the same.
+# Grouped by what the position contains. FEN: board, side, castling, en passant square.
+
+# en passant answers a check
+8/8/8/2pP4/1K6/8/8/5b1k w - c6
+8/8/8/2k5/3Pp3/8/8/4K3 b - d3
+r2Nk3/p3n2r/n7/1pPp2p1/P3Kpp1/4B2P/2PN4/2RQ1B1R w q d6
+8/3r4/4p2P/pPpP4/3K4/6p1/8/3k1q2 w - c6
+q7/8/P7/b3Pp2/6K1/3rk3/q3P3/8 w - f6
+2n5/8/q2P4/1Ppb4/2bK4/6P1/2q1k3/1r6 w - c6
+2k5/8/5q2/6Pp/6K1/8/6n1/8 w - h6
+8/8/8/2P2k2/3pPp2/8/8/1K4R1 b - e3
+8/7q/8/1PpP4/3K4/2r5/P5P1/k6n w - c6
+n4b2/8/4p3/1PpP4/3K1b2/2r5/4q3/6k1 w - c6
+2q5/8/7P/2BPpP2/3K4/1r6/3k4/1b6 w - e6
+8/2RQP3/8/k1K5/pPp3p1/8/2p5/1R6 b - b3
+
+# en passant gives check
+r1b1kb1r/pp5n/n1q5/PP1p2P1/4pP2/2P1P3/4K2N/RNq2B1R b - f3
+rnbq2nr/1p4k1/5p2/p1pp2pB/3PPpP1/2b1B2P/P4K2/RN4NR b - g3
+rnbqkbnr/2p2p2/3p2pp/Pp2p3/Q1P5/4P3/P2P1PPP/RNB1KBNR w KQkq b6
+rn3r2/pp4k1/2pp2p1/4Pp2/1PP1P2P/N3B1PR/P7/R2QK1N1 w Q f6
+rnbq2nr/p4k2/1pp3p1/2Pp1p2/P1Bp1Np1/2P1P3/5P1P/1RB1K2R w K d6
+rn2Q1nr/1k6/8/p1pPpp1p/5B1P/P3KBP1/1P6/RN4NR w - e6
+3B4/8/8/8/k1B2pPp/8/1n3K2/8 b - g3
+5R2/8/3N4/8/1k2pPp1/8/4p1K1/8 b - f3
+n7/3k4/8/KPpP4/8/B6q/8/Q7 w - c6
+8/6k1/8/K5Pp/3q4/8/4qP1P/8 w - h6
+8/2k5/8/Ppq5/8/5r2/2rP4/1K6 w - b6
+8/1k2b3/8/1PpP1K2/2n5/8/8/8 w - c6
+
+# en passant gives double check
+8/5k2/1K4b1/3PpP2/4qQ2/1p6/4r3/8 w - e6
+1b6/3p1k2/8/1K1PpP1q/8/4r3/8/5R2 w - e6
+8/4r3/8/8/4pP1k/8/4K2N/6Q1 b - f3
+6b1/k7/7P/PpP1K3/8/8/4n3/Qb1Q4 w - b6
+7r/6r1/8/8/6Pp/1k6/5P1K/3q4 b - g3
+3K4/6k1/8/4PpP1/1p6/2p3Q1/p7/8 w - f6
+8/2r4P/1r2N3/8/k1pPp3/8/2K1p3/8 b - d3
+8/8/8/Nq6/1pPp2k1/8/1K6/7r b - c3
+2q5/8/8/8/pPp1k3/8/Q1K5/8 b - b3
+8/5k2/6r1/3ppPb1/8/3R4/1N5K/5R2 w - e6
+8/n1k5/P7/2PpP1K1/5r2/1B6/1BR5/8 w - d6
+K7/4k3/8/4PpPP/8/4Q1B1/1p3r1n/8 w - f6
+
+# en passant gives mate
+8/7N/2P4Q/1K3PpP/6Bk/8/6R1/2Q5 w - g6
+5Q2/2k2P1q/8/1KPp4/8/5B1Q/8/8 w - d6
+
+# en passant gives stalemate
+8/3r1p2/2K5/6r1/1pPp1kb1/8/1r6/8 b - c3
+8/8/8/8/Pp6/8/1r6/K3k3 b - a3
+1q6/8/K7/8/1kpPp3/8/8/8 b - d3
+8/8/8/5k2/1pPp4/8/K7/3q4 b - c3
+6N1/7K/3k1B2/3PpP2/2Q5/8/8/8 w - e6
+4B2B/8/5pR1/2PpP3/8/8/p1K5/k7 w - d6
+2b5/8/5n1b/5q2/3k1pP1/1q6/8/K7 b - g3
+
+# en passant is the only legal move
+8/5B2/1P6/6R1/2pP4/2K5/R7/7k b - d3
+7R/8/6Q1/7B/1pP2k2/1B6/1K2Q3/8 b - c3
+5RNR/8/6K1/4Q3/4pPk1/4R3/P7/5R2 b - f3
+8/8/4N3/8/3pP3/B2Q3N/2K5/4k3 b - e3
+4b3/4r3/1k6/pP3K2/7q/n1q1p3/4P3/5n2 w - a6
+5Q2/1P3P2/1BN5/8/k2pP3/3Q2K1/8/8 b - e3
+8/2K5/6Q1/4N3/1Pp4k/2R5/7N/3N4 b - b3
+2q5/6P1/6r1/3PpP2/3K1k2/1q6/6n1/8 w - e6
+5k2/p7/3r4/3Pp2K/5q2/5r2/2p5/7b w - e6
+6Q1/7N/4R3/5k1P/3pPp1R/8/2K5/8 b - e3
+8/b7/p7/Pp1b1K2/4r3/4k3/3r2q1/q7 w - b6
+Q4N2/8/6N1/3p1P1R/pPp1k3/P1Q5/8/6K1 b - b3
+
+# en passant pinned or leaving check: illegal
+8/8/8/K2pP2r/8/8/8/7k w - d6
+8/8/8/KPp4r/8/8/8/7k w - c6
+8/8/8/8/k2Pp2R/8/8/3K4 b - d3
+8/8/8/8/1k1Pp2Q/8/8/K7 b - d3
+rn2q1n1/3k3r/bP3p1p/2p2P1P/pP1pP1p1/6R1/P5B1/RN1QK1B1 b Q e3
+1N6/4K3/8/8/1R1pP2k/8/2N5/8 b - e3
+7k/8/2q2r2/2Ppn3/8/2K5/7B/5r2 w - d6
+8/K2B4/3Q3P/4pN2/2kBPp2/8/8/5Q2 b - e3
+5N2/1B6/8/6K1/1kPp1R2/3Q1N2/8/8 b - c3
+3N1B2/8/8/4K3/2pPp3/8/2k1R3/5N2 b - d3
+5K2/5N2/2R5/8/5pPp/8/2R4k/Q7 b - g3
+8/7N/K7/8/k2Pp1R1/8/6p1/2B5 b - d3
+
+# en passant pinned or leaving check: illegal, and then mate
+1Q2Q3/4R3/N7/8/4pPp1/2KQ2B1/8/1N2k2B b - f3
+4RR2/5K2/Q7/8/pP1k4/8/P7/B6B b - b3
+1k6/3p1q1K/3q4/1P2qPpP/8/7b/8/5n2 w - g6
+k2qq3/8/2K5/2PpP3/3q4/6r1/8/2B5 w - d6
+1b6/8/8/3PpP2/5K2/3k1P1r/2n3q1/1n4r1 w - e6
+7b/3q4/8/4K1pP/4b2r/3q4/2n5/6kB w - g6
+4N3/4B3/PR2R3/3k1N2/2Pp4/1B6/4p3/1K6 b - c3
+8/8/8/4K3/3pP3/5Q1B/3k3R/6R1 b - e3
+8/8/2b5/PpP5/K7/6r1/n2k4/8 w - b6
+2b4b/4qb2/8/1k4pP/b6K/4q3/8/8 w - g6
+1r3r2/2nK1q2/p7/1kbPpP1b/8/8/8/1n6 w - e6
+8/8/8/3K1Q2/RpP4Q/8/4N3/1kB2N2 b - c3
+
+# en passant pinned or leaving check: illegal, and then stalemate
+8/1b6/6r1/K4pPq/b7/pk6/8/6n1 w - f6
+8/8/1R1K1Q2/2R5/k1Pp3Q/3R4/8/6N1 b - c3
+r7/3k4/1r6/qPpK4/8/8/2q5/4q3 w - c6
+6q1/8/4q3/r3Pp1K/4q3/7k/8/8 w - f6
+
+# promotion to bishop gives double check
+3Q4/4q3/n7/8/8/8/Kpq4k/8 b - -
+K1b5/2R1Pk2/8/8/8/B7/3Q4/8 w - -
+5N2/8/kB6/4n3/8/8/3Kp2r/8 b - -
+6Q1/2RPk1P1/K7/8/Q7/8/5q2/8 w - -
+4n3/kP3Q2/5q2/3P1PpP/4K3/8/1r6/8 w - g6
+
+# promotion to bishop gives mate
+4K3/6kP/5N2/8/8/8/2Q4Q/8 w - -
+4n3/8/8/8/8/6k1/2p1Kp2/1qq5 b - -
+
+# promotion to bishop gives stalemate
+8/1P6/8/8/8/2R2R2/K5k1/R7 w - -
+8/8/8/8/4q3/K7/p2p4/1k6 b - -
+k7/2P5/1Q6/8/8/8/8/K7 w - -
+8/8/8/8/8/2k5/p2p2r1/3K4 b - -
+8/2P2P2/1k6/R4N2/8/2Q3B1/8/4K3 w - -
+k7/P1P4R/8/8/8/8/8/K3N3 w - -
+8/PP6/8/8/8/7B/8/5K1k w - -
+8/8/1n1k4/8/r2q4/1K6/pp6/8 b - -
+8/4k3/8/8/r1n5/8/p2p4/K7 b - -
+k7/2P4R/5K2/8/5BQ1/8/8/8 w - -
+8/7b/8/8/8/1k6/4p3/K7 b - -
+3k4/P2P4/3K4/7R/8/8/8/8 w - -
+
+# promotion to knight gives double check
+rnr1Q2Q/5P2/2p3k1/p7/p1b1p3/N1Pp2PN/6B1/1RB3K1 w - -
+5N2/8/8/6p1/4pPpk/4N3/q1p1K3/6Q1 b - f3
+4k3/8/8/8/8/8/3K1pq1/8 b - -
+4N3/1RP1k3/8/1KR4B/8/8/5p2/8 w - -
+8/2Q2P1k/2KN4/8/8/8/8/8 w - -
+8/RP1k4/8/4K3/8/8/8/8 w - -
+8/2k5/4R3/8/6n1/8/r4pK1/4Q3 b - -
+3k4/8/8/3b4/q7/2K5/p2p4/4q3 b - -
+8/1R3P1k/5q2/1Q6/8/6K1/6p1/8 w - -
+8/1k1PR3/8/8/5K2/8/8/8 w - -
+8/7B/8/3k4/8/2Kb4/1p5p/q7 b - -
+8/4RP1k/6n1/8/8/8/4K3/8 w - -
+
+# promotion to knight gives mate
+3n4/7k/8/8/6q1/4Q3/3p1K1p/7r b - -
+8/3P4/4k3/2B5/3Q2b1/4K3/8/1Q6 w - -
+
+# promotion to knight gives stalemate
+7k/5P1P/1B6/8/K5R1/6Q1/8/5N2 w - -
+8/8/3k4/8/8/2q5/1p3p2/3K2n1 b - -
+1q6/8/8/3n2r1/8/5n2/p1p1k3/K7 b - -
+5k2/8/8/8/8/8/p1pr4/K7 b - -
+3k1K2/1P6/8/8/8/8/8/2R5 w - -
+
+# promotion to queen gives double check
+1r6/1R4Pk/K7/8/8/2Q5/2p5/2R5 w - -
+N7/8/8/2k5/8/8/pKp2q2/8 b - -
+8/4kP1R/1r6/K7/8/8/8/8 w - -
+7B/2kP1Q2/1n6/8/8/8/4K1p1/8 w - -
+2B5/8/5Q2/8/8/1k6/1q4pK/3q4 b - -
+8/1N1b4/8/8/6k1/8/q4pK1/8 b - -
+8/K1P2kPQ/2q5/8/8/8/8/8 w - -
+8/4P3/8/2B1q3/8/6q1/Kp4r1/3k4 b - -
+8/8/4k3/8/8/8/qpK3bN/5B2 b - -
+8/5kPR/8/8/8/8/6pK/8 w - -
+8/6R1/R3b3/5k2/8/8/r3pK1p/8 b - -
+8/5kPQ/6n1/8/8/8/5K2/8 w - -
+
+# promotion to queen gives mate
+6k1/4PR2/6K1/8/8/8/8/8 w - -
+k7/2P5/1K6/8/8/8/8/8 w - -
+rk6/5P2/1PB5/p5p1/P5Np/7P/2R1K3/1N1n4 w - -
+4N2r/4B3/n5k1/4p1p1/3bP2p/7R/1pr5/4K1N1 b - -
+3k4/2N5/2r5/8/5p2/3p3p/1Nb2p1P/1N5K b - -
+b3k2r/1PrpP3/8/1PP1R3/5p2/N7/5p1p/7K b - -
+rnb1kb2/1P1ppp2/5P2/p1P3p1/4P3/R3Q2p/4BKPP/1NB3NR w q -
+N5k1/4P3/5BP1/8/8/3P1K1N/1b6/4N1q1 w - -
+1n3b1r/4k3/4P2p/4Rp1p/p3nPPP/4P3/2pr4/b1KR1BN1 b - -
+5b1r/4k3/n3P2p/1B2Rp1p/p3nPPP/4P3/2pr4/b1KR2N1 b - -
+5R2/8/8/2N5/2pPpN2/6k1/p7/1N5K b - d3
+k7/2Q2P1P/8/p2K4/8/8/5n2/7n w - a6
+
+# promotion to queen gives stalemate
+3k4/8/5n2/8/K7/3q4/3bp3/5N1n b - -
+5B2/3QP3/1k6/pP2K3/Q7/8/8/8 w - a6
+7R/5P2/8/1N6/8/4k3/3R1N2/R3K2R w KQ -
+8/6P1/5kN1/8/4PP2/8/8/R3K2R w KQ -
+8/5P1k/8/2R4B/8/6K1/8/R7 w - -
+8/1N4P1/8/8/8/7B/2K5/k7 w - -
+8/1r6/8/8/2k3b1/1q6/1p1K1p2/8 b - -
+1K6/8/2q5/8/2k5/8/3p2p1/8 b - -
+6K1/P1P5/3k4/4R3/8/6B1/8/8 w - -
+8/5P1k/4R3/8/8/3N4/4K3/8 w - -
+4k3/8/8/4q3/6b1/8/2pK1p2/1q6 b - -
+5k1K/7P/8/2q2n2/8/5r2/5p2/8 b - -
+
+# promotion to rook gives mate
+k7/2R2P2/8/p2K4/6n1/4R3/N1q5/8 w - a6
+k7/2P4R/8/1K3PpP/8/8/7p/q7 w - g6
+8/N5k1/8/6r1/2RPp2K/8/P6p/6r1 b - d3
+rn2k2r/2P3Q1/8/8/2B5/8/1R6/4K2R w Kkq -
+r3k2r/5N2/8/8/8/8/1p4q1/R3K1nR b KQq -
+2r1k3/2Q4P/6b1/8/8/8/8/4K2R w K -
+4k2r/8/8/8/8/2p2p2/6p1/R2nK2R b KQk -
+r3k2r/1PR5/8/7p/7Q/2P5/8/4K3 w kq -
+1n3k2/1RP5/8/3N4/8/8/8/R3K2R w KQ -
+8/8/4b3/8/8/3n1Kb1/4pp1k/3q4 b - -
+8/8/8/8/8/5k1K/5p1p/8 b - -
+2k5/P7/2K5/8/8/6n1/5R2/8 w - -
+
+# promotion to rook gives stalemate
+8/4q3/8/8/8/8/Kpp4k/8 b - -
+3B4/3P1kP1/8/1R6/6Q1/8/1K6/8 w - -
+8/8/3q4/1k5r/8/4K3/2p3pq/7q b - -
+k1K5/P6P/R7/8/8/8/8/8 w - -
+7k/8/3r4/8/1n6/6q1/pK2p3/8 b - -
+2bk4/1P3Q2/8/8/8/8/8/5K2 w - -
+8/1P2P3/8/2K5/2Q5/k7/8/8 w - -
+8/8/1n6/4b3/8/K7/1p2r3/3k2q1 b - -
+8/2PP3k/8/6Q1/8/7K/8/5RR1 w - -
+8/K5P1/8/8/8/8/7p/7k w - -
+8/q7/3n4/8/8/3q4/pK2p3/6k1 b - -
+
+# castling gives check
+8/8/8/8/8/8/6PP/R3K2k w Q -
+5k2/8/8/8/8/8/8/4K2R w K -
+r3k2r/8/1P6/2p5/8/8/8/2N2K2 b kq -
+8/8/8/8/8/8/8/1k2K2R w K -
+r3k2r/2r5/8/8/8/1p3N2/8/3K1N2 b kq -
+r3k2r/8/8/3K4/8/8/5p2/b7 b kq -
+3k1n2/8/8/5p2/5r2/8/8/R3K2R w KQ -
+r3k2r/Q7/8/8/5KBb/8/8/8 b kq -
+r3k2r/p7/8/8/1P6/5Kb1/8/8 b kq -
+r3k2r/3q4/8/6n1/2P2K2/8/8/8 b kq -
+4k2r/8/8/8/8/2Q2K2/2p2p2/8 b k -
+5R2/8/3k4/8/2q5/2R5/8/R3K2R w KQ -
+
+# castling gives mate
+K3k2r/3rp3/8/4P3/8/8/8/8 b k -
+r3k2r/7n/8/8/6p1/q5q1/3K1b2/3b4 b kq -
+8/8/8/8/8/8/Q7/2k1K2R w K -
+8/8/8/B7/8/p2B4/3Q4/k3K2R w K -
+r3k2r/4r3/3b4/5K2/8/5P2/8/3r2r1 b kq -
+5k2/8/6Q1/1p5P/4Q3/8/8/4K2R w K -
+r3k2K/q7/8/8/8/4P3/pNP5/8 b q -
+8/8/3BQq2/8/6r1/5kP1/8/R3K2R w KQ -
+8/8/4r3/1B1k4/8/4Q3/P7/R3K2R w KQ -
+8/8/8/8/8/8/R7/R3K2k w Q -
+8/3P4/8/7r/8/2P5/5R2/k3K2R w K -
+r3k3/8/3K4/8/8/P1r3p1/4r2N/7N b q -
+
+# castling gives stalemate
+r3k2r/6b1/8/8/8/5q2/1q6/4K3 b kq -
+r3k2r/P7/6r1/8/8/2n5/5r2/4K3 b kq -
+4k3/8/3Q4/8/7N/1R6/8/R3K2R w KQ -
+3rk2r/8/1b6/q7/4K3/8/1p6/8 b k -
+r3k2r/8/8/8/8/1q5r/4K3/2q5 b kq -
+r3k2r/8/8/8/8/8/2q5/4K3 b kq -
+
+# castling is legal with the rook attacked
+r3k2r/8/8/8/8/8/1q6/R3K2R w KQkq -
+2b2Nnr/1r6/3pP2p/1pPN1k1P/p5p1/P1bp2P1/2PB4/R3KBNR w KQ -
+rnb1k2r/p7/Bppbpnp1/3pP3/5P2/PP4P1/2P1K3/RNB3NR b kq -
+r3kb1r/4p3/p4npp/1P3b1P/3P1pP1/4p1R1/3NN1B1/2BK3R b kq -
+r3k2r/1P6/8/5n2/5P2/8/8/R3K3 w Qkq -
+r3k3/8/8/8/8/8/8/R3K2R b KQq -
+r3k2r/8/6N1/7P/6nr/8/1P6/R3K2R b KQkq -
+r2Nk2r/8/8/8/8/8/8/R2RK2R w KQkq -
+4k2r/8/8/8/8/8/8/R3K2R w KQk -
+r3k2r/8/8/5rr1/4Np2/8/3N4/4K2R b Kk -
+r3k2r/8/8/8/3Q4/8/8/R3K2R b KQkq -
+r3k2r/8/5b2/8/6R1/5p2/8/R3K2R w KQkq -
+
+# castling queenside is legal with b1/b8 attacked
+r3k3/7R/8/1R2P2R/8/8/2q5/R3K3 b Qq -
+r3k2r/8/8/8/8/1Q6/8/R3K2R b Kkq -
+4k2r/1R6/6q1/6Q1/6R1/4P3/8/R3K2R w KQk -
+r3k3/6br/8/8/2N5/1Q6/8/R3K2R b KQq -
+r3k3/7B/8/8/3r4/1R6/8/4K3 b q -
+r3k2r/Bp6/8/6P1/8/8/6N1/R3KN1R b KQkq -
+4k2r/8/8/N4b2/8/8/b7/R3K2R w KQk -
+r3k2r/8/4p2P/8/8/n7/8/R3K2R w KQkq -
+1q2k2r/8/8/2Q5/8/3P4/8/R3K3 w Qk -
+r3k2r/8/4n1n1/8/8/8/b7/R3K2R w KQkq -
+r3k2r/P7/8/8/5p2/8/8/R3K2R b KQkq -
+r3k2r/8/8/5b2/8/4P3/7N/R3KN1R w KQk -
+
+# castling with a clear path is illegal: in check, through or into an attacked square
+r3k2r/8/8/8/8/8/5q2/R3K2R w KQkq -
+r3k2r/8/8/8/8/8/4q3/R3K2R w KQkq -
+r3k2r/8/8/8/8/8/6q1/R3K2R w KQkq -
+r3k2r/8/8/8/8/8/7q/R3K2R w KQkq -
+3qk2r/r1p2pbp/P1n1Qn2/1P2P3/2Pp4/4b1P1/5p1N/R4R1K b k -
+r3k1nr/P5p1/n7/1p2p1P1/3bP2p/1p5Q/8/1NBK2NR b kq -
+r1bq2nr/ppp1k1pp/n4p2/6B1/4P3/N7/Pb2PPPP/R3KBNR w KQ -
+r1b3nr/ppp1k1pp/n2q1p2/8/4P3/N3B3/Pb2PPPP/R3KBNR w KQ -
+r1b3nr/ppp1k1pp/n4p2/8/1q2P1P1/N3B3/Pb2PP1P/R3KBNR w KQ -
+r3kbnr/8/P3p3/pBp5/P4pb1/7p/7P/RN2K1NR b kq -
+r3kN1r/1b3p1p/n1p3Pn/pp1Q4/3P2P1/NPP4B/4N3/R1BK3R b kq d3
+r3kN1r/1b5p/n1p1Q1Pn/pp3p2/3P2P1/NPP4B/4N3/R1BK3R b kq -
+
+# double check: only the king moves
+4k3/8/8/8/1b6/8/4r3/R3K3 w Q -
+rn6/5B2/p4b2/P4pk1/8/1r2p1pR/1K2N3/8 w - -
+5r2/2k1N2Q/2pp4/p1PnP1np/p4KP1/8/8/R1B1bb1R w - -
+rnb3nr/5k2/1p4p1/p1Pp1pq1/P3P2P/2Pp4/4Np2/1RB1R1K1 w - -
+r1R2b2/5k2/3P2r1/p1P5/3R1P2/3p3p/3B3p/1N4K1 w - -
+7B/8/8/1N6/6p1/2k3P1/8/3KR1N1 b - -
+4r1nr/4k3/1p3ppb/1Ppn4/p1P1b2p/P3KN1N/R5BR/2B5 w - -
+1nk2bn1/5b2/2PB1P2/3P4/1p4Pp/1N5N/5bP1/r5KR w - -
+r3k2r/4q3/5R2/8/8/5Pb1/8/4K2R w Kk -
+4k2r/8/8/8/4P1R1/3P4/6n1/4K1r1 w - -
+4k2r/8/8/4Q2Q/8/8/8/R3K2R b KQk -
+r3k2r/5P2/8/Pr6/8/8/4Q3/R3K2R b KQkq -
+
+# mate
+6rk/5Npp/8/8/8/8/8/6K1 b - -
+8/7r/5P2/4nn2/4k1K1/4b1b1/8/8 w - -
+8/8/3K3n/8/8/2N5/8/kR6 b - -
+5B2/r2k3n/1r6/2p3NP/4p3/4Pn2/8/Kn1r4 w - -
+5bk1/r1p5/P1P5/2P5/3ppbp1/8/R4pKr/5R2 w - -
+r4rk1/6Q1/3p1P2/q2P4/4b1n1/1p1B3p/1K6/2B5 b - -
+rnbqkbnr/p2pp3/1p3p1p/2P3pQ/8/4P1P1/P1PP1P1P/RNB1KBNR b KQkq -
+2kQ4/8/Pp3B2/1p3P2/1P4P1/5P1p/5K2/RN4NR b - -
+rnbk3r/3p4/3P3P/p4P2/2P4P/1q2p3/N4q2/2R1K3 w - -
+rnbqkbnr/ppppp3/5pQp/8/8/4P2N/PPPP1PPP/RNB1KB1R b KQkq -
+4B1B1/8/r7/k7/1nNp4/1P5K/3p4/8 b - -
+1k3n2/1b6/1K6/1r5B/8/2n5/8/b7 w - -
+
+# stalemate
+7k/5Q2/6K1/8/8/8/8/8 b - -
+2k2K2/1r6/5n2/8/8/8/p7/b7 w - -
+8/4k3/6p1/6Pr/7p/1b5P/r2n4/2K5 w - -
+5k2/5B2/3P2K1/5P2/8/8/8/8 b - -
+8/2b5/8/8/8/8/5kn1/7K w - -
+8/3k4/q2q3n/8/8/8/8/4K2n w - -
+K5NQ/P7/k7/1R3B2/P2Q4/2Q5/8/Q7 b - a3
+8/1n4q1/8/p2p3K/8/k7/3n2n1/8 w - a6
+1r3k2/8/2r5/K5p1/4q1q1/3p1q2/6r1/5b2 w - g6
+K1n3q1/8/1q3n2/p7/1k6/8/8/8 w - a6
+7K/1q6/p1k2n2/3p4/6b1/8/2nr4/q7 w - d6
+K7/8/1q1r4/6p1/4k2p/6b1/8/8 w - g6

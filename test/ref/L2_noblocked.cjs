@@ -1,0 +1,7 @@
+b=[c=un=15,e=y=t=8,n=z=0];for(j in s=`dcebaecd${10n**40n-10n**32n}1111111154632645`)b[j*2-j%8]='0x'+s[j]-0;C=i=>'20003001'[i%112]<<i/56,G=(i,f,m,P=b[i]&7,d=f-i,x=d%15?d%16?d%17?1:17:16:15,s=d<0?-x:x,S=_=>(i+=s)==f||b[i]<1&&S())=>P-4?P-2?P-1?P+P*4%x&S():m^d<d*t?x-16?1&~x%d&&m|b[f]|f==e:d/s<2+(i%96<24)>b[f]&S():0:~m+3%d?d==s:c&C(r=f+=s-!~s)&&T()+T(i+s)<S():d*d%765%128==68,T=(x=b.indexOf(2+t))=>b.some((p,j)=>p&8^t&&G(j,x,1)),U=(i,f,p=3,P=b[i]-t,d=P*(i-f)**2,Q=i+f>>1)=>((b=b.slice())[f]=P-1|f%112>7?b[i]:p|t,b[i]=b[e-f|P-1?i:f^16]=0,d-8?d-1024?8:Q:U(r,Q)),L=(i,x,q=b)=>b[x]+~t>>3&&~b[i]&8^t&&G(i,x)&&(U(i,x),x=T(),b=q,!x),R=G[b+e+t+c]=1,x=Buffer.alloc(1),u=(s='')=>{for(;;)try{if(!require('fs').readSync(0,x)||(s+=x,x[0]==10))return s}catch(v){if(v.code!='EAGAIN')return s;Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,9)}},J=V=>(V=K.charCodeAt(V)+8*K[++V]-105)*2-V%8,F=_=>console.log(`[2J[H
+
+   ${z?z:T()?'C!':''}   M=${n}   R=${R}
+
+   ${b.map((p,w)=>'-pkqnrb..PKQNRB'[b[D=w^7<<t/2]]+(w%8>6?' '+-~(D>>4)+`
+   `:' ')).join``}${t?'a b c d e f g h':'h g f e d c b a'}
+`);for(F();!z&&(K=u().toLowerCase());F())L(i=J(0),Y=J(2)&119)&&(z=(n=!b[Y]*b[i]&6&&n+1,c&=~C(i)&~C(Y),e=U(i,Y,{r:5,b:6,n:4}[K[4]]),t^=8,e=b.some((p,j)=>p==1+t&&L(j,e))?e:8,R=G[k=b+e+t+c]=-~G[k],b.every((p,j)=>b.every((_,x)=>!L(j,x)))?T()?t?'B#':'W#':'SM':(o=0,b.map((p,i)=>p%8>5?o|=i%15%2+1:p%8>2?o+=p%2?9:4:p%8-1||(o=5)),!(4%o))?'DP':R>4?'5R':n>149?'75':0))
